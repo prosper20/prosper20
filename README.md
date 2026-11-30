@@ -14,7 +14,7 @@ Full-stack software engineer in **Abuja, Nigeria**. I build production web platf
 |---|---|---|
 | **[Japahub case study](https://github.com/prosper20/japahub-case-study)** | Migration platform: web app, native mobile, self-serve ad platform, RBAC admin, AI assistant. Primary contributor (~880 commits). | Next.js 15 · Express · Socket.IO · Prisma · Kotlin · SwiftUI |
 | **[ZEGA](https://github.com/prosper20/zega)** · [live](https://zega-ms.vercel.app) | Facilities maintenance reporting: report, track and resolve issues with SLAs and an audit trail | Next.js · TypeScript · Prisma |
-| **[Spaces](https://github.com/prosper20/spaces-frontend)** | Real-time collaboration platform ([backend](https://github.com/prosper20/spaces-backend)) | React · Node.js · WebSockets |
+| **[Spaces](https://github.com/prosper20/spaces-frontend)** · [live](https://spaces-frontend-omega.vercel.app) | Real-time collaboration platform ([backend](https://github.com/prosper20/spaces-backend)) | React · Node.js · WebSockets |
 | **[AATC VMS](https://github.com/prosper20/vms)** | Enterprise visitor management system for a diplomatic/banking facility | Next.js · TypeScript |
 | **[NameDocs](https://github.com/prosper20/namedocs)** · [live](https://www.namedocs.online) | A global encyclopedia of names, meanings and origins | Next.js · TypeScript |
 | **[Loadlink](https://github.com/prosper20/Loadlink)** | Peer-to-peer courier platform | TypeScript · Node.js |
