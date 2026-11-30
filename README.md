@@ -1,4 +1,4 @@
-### Hi, I'm Bobson 👋
+### Hi, I'm Bobson
 
 Full-stack software engineer in **Abuja, Nigeria**. I build production web platforms end to end with **TypeScript, Next.js, Node.js and PostgreSQL**: real-time apps, B2B dashboards, payments and AI-assisted features.
 
@@ -8,7 +8,7 @@ Full-stack software engineer in **Abuja, Nigeria**. I build production web platf
 
 ---
 
-#### ⭐ Featured work
+#### Featured work
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -19,12 +19,12 @@ Full-stack software engineer in **Abuja, Nigeria**. I build production web platf
 | **[NameDocs](https://github.com/prosper20/namedocs)** · [live](https://www.namedocs.online) | A global encyclopedia of names, meanings and origins | Next.js · TypeScript |
 | **[Loadlink](https://github.com/prosper20/Loadlink)** | Peer-to-peer courier platform | TypeScript · Node.js |
 
-#### 🧰 Tech I use
+#### Tech I use
 
 **Languages:** TypeScript, JavaScript, Python, SQL, C<br/>
 **Frontend:** React, Next.js, Tailwind CSS, shadcn/ui, Zustand, TanStack Query<br/>
 **Backend:** Node.js, Express, Socket.IO, Prisma, PostgreSQL, MongoDB<br/>
 **Cloud & tooling:** AWS (S3, Amplify, CloudFront), Vercel, Railway, Docker, GitHub Actions
 
-#### 📫 Get in touch
-Open to full-stack engineering roles, remote or hybrid. Reach me via my [portfolio](https://bubstack-dev.vercel.app) or [X](https://x.com/bub_seen).
+#### Get in touch
+Open to full-stack engineering roles, remote or hybrid. Reach me via my [portfolio](http://bobson.website) or [X](https://x.com/bub_seen).
