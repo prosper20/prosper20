@@ -4,7 +4,7 @@ Full-stack software engineer in **Abuja, Nigeria**. I build production web platf
 
 - 🔨 Building **[Japahub](https://www.japahub.com)**, a platform for safe migration (web, Android, iOS, B2B ads platform, admin)
 - 💼 Software Engineer at **[9stack](https://9stack.vercel.app)**
-- 🌐 Portfolio: **[bubstack-dev.vercel.app](https://bubstack-dev.vercel.app)** · X: [@bub_seen](https://x.com/bub_seen)
+- 🌐 Portfolio: **[bobson.website](http://bobson.website)** · X: [@bub_seen](https://x.com/bub_seen)
 
 ---
 
