@@ -2,7 +2,7 @@
 
 Full-stack software engineer in **Abuja, Nigeria**. I build production web platforms end to end with **TypeScript, Next.js, Node.js and PostgreSQL**: real-time apps, B2B dashboards, payments and AI-assisted features.
 
-- 🔨 Building **[Japahub](https://www.japahub.com)**, a platform for safe migration (web, Android, iOS, B2B ads platform, admin)
+- 🔨 Built **[Japahub](https://www.japahub.com)**, a platform for safe migration (web, Android, iOS, B2B ads platform, admin)
 - 💼 Software Developer and Technical Lead at **Pentagon Securities**
 - 🌐 Portfolio: **[bobson.website](https://www.bobson.website)** · X: [@bub_seen](https://x.com/bub_seen)
 
