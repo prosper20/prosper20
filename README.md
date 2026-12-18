@@ -4,7 +4,7 @@ Full-stack software engineer in **Abuja, Nigeria**. I build production web platf
 
 - 🔨 Built **[Japahub](https://www.japahub.com)**, a platform for safe migration (web, Android, iOS, B2B ads platform, admin)
 - 💼 Software Developer and Technical Lead at **Pentagon Securities**
-- 🌐 Portfolio: **[bobson.website](https://www.bobson.website)** · X: [@bub_seen](https://x.com/bub_seen)
+- 🌐 Portfolio: **[bobson.website](https://www.bobson.website)** · LinkedIn: [in/bobson-prosper-paebi](https://www.linkedin.com/in/bobson-prosper-paebi)
 
 ---
 
@@ -27,4 +27,4 @@ Full-stack software engineer in **Abuja, Nigeria**. I build production web platf
 **Cloud & tooling:** AWS (S3, Amplify, CloudFront), Vercel, Railway, Docker, GitHub Actions
 
 #### Get in touch
-Open to full-stack engineering roles, remote or hybrid. Reach me via my [portfolio](https://www.bobson.website) or [X](https://x.com/bub_seen).
+Open to full-stack engineering roles, remote or hybrid. Reach me via my [portfolio](https://www.bobson.website) or [LinkedIn](https://www.linkedin.com/in/bobson-prosper-paebi).
