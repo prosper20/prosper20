@@ -1,8 +1,9 @@
 ### Hi, I'm Bobson
 
-Full-stack software engineer in **Abuja, Nigeria**. I build production web platforms end to end with **TypeScript, Next.js, Node.js and PostgreSQL**: real-time apps, B2B dashboards, payments and AI-assisted features.
+Full-stack software engineer in **Abuja, Nigeria**. I build production web platforms end to end with **TypeScript, Next.js, Node.js, Ruby on Rails and PostgreSQL**: real-time apps, B2B dashboards, payments and AI-assisted features.
 
 - 🔨 Built **[Japahub](https://www.japahub.com)**, a platform for safe migration (web, Android, iOS, B2B ads platform, admin)
+- 🛠️ Built the **Ruby on Rails** backend and Next.js front end for Shoppergetit, an e-commerce platform
 - 💼 Software Developer and Technical Lead at **Pentagon Securities**
 - 🌐 Portfolio: **[bobson.website](https://www.bobson.website)** · LinkedIn: [in/bobson-prosper-paebi](https://www.linkedin.com/in/bobson-prosper-paebi)
 
@@ -21,9 +22,9 @@ Full-stack software engineer in **Abuja, Nigeria**. I build production web platf
 
 #### Tech I use
 
-**Languages:** TypeScript, JavaScript, Python, SQL, C<br/>
+**Languages:** TypeScript, JavaScript, Ruby, Python, SQL, C<br/>
 **Frontend:** React, Next.js, Tailwind CSS, shadcn/ui, Zustand, TanStack Query<br/>
-**Backend:** Node.js, Express, Socket.IO, Prisma, PostgreSQL, MongoDB<br/>
+**Backend:** Node.js, Express, Ruby on Rails, Active Record, Socket.IO, Prisma, PostgreSQL, MongoDB, Redis<br/>
 **Cloud & tooling:** AWS (S3, Amplify, CloudFront), Vercel, Railway, Docker, GitHub Actions
 
 #### Get in touch
